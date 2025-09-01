@@ -1,0 +1,26 @@
+#include <stdio.h>
+
+void zigzag(int n) {
+    if(n==0) return ;
+
+    printf(" %d",n);
+    zigzag(n-1);
+    printf(" %d",n);
+    zigzag(n-1);
+    printf(" %d",n);
+
+    return;
+   
+}
+
+int main(int argc, char const *argv[]) {
+    int n, m;
+
+    printf("Enter number : ");
+    scanf("%d", &n);
+
+    zigzag(n);
+
+
+    return 0;
+}
